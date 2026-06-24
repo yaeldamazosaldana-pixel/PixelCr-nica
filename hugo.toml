@@ -1,0 +1,4 @@
+baseURL = 'https://yaeldamazosaldana-pixel.github.io/pixelcronica/'
+languageCode = 'es-mx'
+title = 'PixelCrónica'
+theme = 'ananke'
